@@ -9,7 +9,7 @@ These are real failures from my own work with agents. I give each one a rule and
 | | Failure | Skills | Status |
 |---|---|---|---|
 | 01 | “Done” is a claim. | [solo-agent-guards](https://github.com/robfold/solo-agent-guards), [do-the-thing](https://github.com/robfold/do-the-thing) | Shipped |
-| 02 | Decisions outlive sessions. | [architecture-decisions](https://github.com/robfold/architecture-decisions), decision-ledger (not public yet) | In progress |
+| 02 | Decisions outlive sessions. | [decision-ledger](https://github.com/robfold/solo-agent-guards/tree/main/skills/decision-ledger), [architecture-decisions](https://github.com/robfold/architecture-decisions) | Shipped |
 | 03 | Long sessions drift. | [task-breakdown](https://github.com/robfold/task-breakdown) | Partly covered |
 | 04 | Sessions must see each other. | [solo-agent-guards](https://github.com/robfold/solo-agent-guards), [lane-desk](https://github.com/robfold/lane-desk) | Partly covered |
 | 05 | Step on a trap once. | [flavored-stack](https://github.com/robfold/flavored-stack) | Partly covered |
