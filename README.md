@@ -17,6 +17,6 @@ These are real failures from my own work with agents. I give each one a rule and
 | 07 | Do not decide for the human. | [intent-interview](https://github.com/robfold/intent-interview), [painless-spec](https://github.com/robfold/painless-spec), [user-stories](https://github.com/robfold/user-stories), [scope-harisen](https://github.com/robfold/scope-harisen) | Partly covered |
 | + | And Korean is a first-class language. | [ste-ko](https://github.com/robfold/ste-ko), [no-ai-slop-ko](https://github.com/robfold/no-ai-slop-ko), [ux-writing-ko](https://github.com/robfold/ux-writing-ko), [copywriting-ko](https://github.com/robfold/copywriting-ko) | Shipped |
 
-All 17 projects: [robfold.dev/#projects](https://robfold.dev/#projects)
+All 18 projects: [robfold.dev/#projects](https://robfold.dev/#projects)
 
 <sub>Generated from [robfold.dev](https://github.com/robfold/robfold.dev).</sub>
