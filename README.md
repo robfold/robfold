@@ -1,22 +1,23 @@
 ## Rob
 
-### Seven ways AI coding agents failed in my work.
+I'm Rob. I build open-source skills and tools for working with AI coding agents. I run my own work with several agents at once, in Korean and English.
 
-All of these happened in my own projects. For each one I wrote a rule so it doesn't happen again, and an open-source skill that carries the rule. Some skills are finished. Some I'm still building.
+**[robfold.dev](https://robfold.dev/)** · [한국어](https://robfold.dev/ko/) · [Get the letter](https://robfold.dev/#subscribe)
 
-**[robfold.dev](https://robfold.dev/)** · [한국어](https://robfold.dev/ko/) · [Subscribe](https://robfold.dev/#subscribe)
+### Agent Team Kit
 
-| | Failure | Skills | Status |
-|---|---|---|---|
-| 01 | It reports work as done when it isn't. | [solo-agent-guards](https://github.com/robfold/solo-agent-guards), [do-the-thing](https://github.com/robfold/do-the-thing) | Shipped |
-| 02 | A new session doesn't know what was already decided. | [decision-ledger](https://github.com/robfold/solo-agent-guards/tree/main/skills/decision-ledger), [architecture-decisions](https://github.com/robfold/architecture-decisions) | Shipped |
-| 03 | Long runs lose the first instructions. | [task-breakdown](https://github.com/robfold/task-breakdown) | Partly covered |
-| 04 | Several sessions grab the same work at once. | [solo-agent-guards](https://github.com/robfold/solo-agent-guards), [lane-desk](https://github.com/robfold/lane-desk) | Partly covered |
-| 05 | Defaults and key names go unchecked. | [flavored-stack](https://github.com/robfold/flavored-stack) | Partly covered |
-| 06 | Review happens only when I ask for it. | [done-checklist](https://github.com/robfold/solo-agent-guards/tree/main/skills/done-checklist) | Shipped |
-| 07 | It decides things I should decide. | [intent-interview](https://github.com/robfold/intent-interview), [painless-spec](https://github.com/robfold/painless-spec), [user-stories](https://github.com/robfold/user-stories), [scope-harisen](https://github.com/robfold/scope-harisen) | Partly covered |
-| + | Korean gets its own rules. | [ste-ko](https://github.com/robfold/ste-ko), [no-ai-slop-ko](https://github.com/robfold/no-ai-slop-ko), [ux-writing-ko](https://github.com/robfold/ux-writing-ko), [copywriting-ko](https://github.com/robfold/copywriting-ko) | Shipped |
+Six role files, shared team rules, a card for every task, and a check before anything ships, installed in a project with one script. Pre-launch, kit $29, fixed-price setup $299: [get notified at launch](https://robfold.dev/kit/).
 
-All 25 projects: [robfold.dev/#projects](https://robfold.dev/#projects)
+### Skills & tools
+
+**Agent work**: [do-the-thing](https://github.com/robfold/do-the-thing) · [solo-agent-guards](https://github.com/robfold/solo-agent-guards) · [scope-harisen](https://github.com/robfold/scope-harisen) · [agent-team-roles](https://github.com/robfold/agent-team-roles) · [agent-team-protocol](https://github.com/robfold/agent-team-protocol) · [task-breakdown](https://github.com/robfold/task-breakdown) · [seam-sense](https://github.com/robfold/seam-sense) · [make-it-fail](https://github.com/robfold/make-it-fail) · [show-the-proof](https://github.com/robfold/show-the-proof) · [stop-the-train](https://github.com/robfold/stop-the-train)
+
+**Specs and decisions**: [intent-interview](https://github.com/robfold/intent-interview) · [user-stories](https://github.com/robfold/user-stories) · [painless-spec](https://github.com/robfold/painless-spec) · [architecture-decisions](https://github.com/robfold/architecture-decisions) · [one-word-one-thing](https://github.com/robfold/one-word-one-thing) · [ask-the-decider](https://github.com/robfold/ask-the-decider) · [prfaq-smoke-test](https://github.com/robfold/prfaq-smoke-test)
+
+**Korean writing**: [ste-ko](https://github.com/robfold/ste-ko) · [no-ai-slop-ko](https://github.com/robfold/no-ai-slop-ko) · [ux-writing-ko](https://github.com/robfold/ux-writing-ko) · [copywriting-ko](https://github.com/robfold/copywriting-ko)
+
+**Stack and tools**: [flavored-stack](https://github.com/robfold/flavored-stack) · [next-on-workers](https://github.com/robfold/next-on-workers) · [lane-desk](https://github.com/robfold/lane-desk) · [ctx-registry](https://github.com/robfold/ctx-registry)
+
+Most of these started with something going wrong in my own work: [the seven failures](https://robfold.dev/failures/).
 
 <sub>Generated from [robfold.dev](https://github.com/robfold/robfold.dev).</sub>
