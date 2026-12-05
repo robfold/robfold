@@ -12,7 +12,7 @@ I'm Rob. I work by running several AI coding agents at once, on my own. These ar
 
 **Running several agents**: [lane-desk](https://github.com/robfold/lane-desk) · [stop-the-train](https://github.com/robfold/stop-the-train) · [scope-harisen](https://github.com/robfold/scope-harisen) · [task-breakdown](https://github.com/robfold/task-breakdown)
 
-**Proof before done**: [do-the-thing](https://github.com/robfold/do-the-thing) · [make-it-fail](https://github.com/robfold/make-it-fail) · [show-the-proof](https://github.com/robfold/show-the-proof) · [seam-sense](https://github.com/robfold/seam-sense)
+**Proof before done**: [make-it-fail](https://github.com/robfold/make-it-fail) · [show-the-proof](https://github.com/robfold/show-the-proof) · [seam-sense](https://github.com/robfold/seam-sense)
 
 **Plans and decisions**: [ask-the-decider](https://github.com/robfold/ask-the-decider) · [one-word-one-thing](https://github.com/robfold/one-word-one-thing) · [painless-spec](https://github.com/robfold/painless-spec) · [user-stories](https://github.com/robfold/user-stories) · [architecture-decisions](https://github.com/robfold/architecture-decisions) · [prfaq-smoke-test](https://github.com/robfold/prfaq-smoke-test)
 
