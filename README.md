@@ -8,4 +8,12 @@
 
 [규칙 6.2 원문](https://github.com/robfold/ste-ko/blob/v0.8.0/SPEC.md#62-사실-추론-미확인을-구분한다-필수)
 
+## [intent-interview](https://github.com/robfold/intent-interview)
+
+AI가 작업을 시작하기 전에 객관식 질문을 하나씩 합니다.
+
+“영업팀 화면이 필요해”라고 하면, 담당자가 오늘 연락할 고객을 찾을지, 팀장이 밀린 거래를 살필지 묻습니다.
+
+[영업팀 대화 예시](https://github.com/robfold/intent-interview/blob/main/examples/sales.ko.md)
+
 [robfold.dev](https://robfold.dev/ko/) · [rob@robfold.dev](mailto:rob@robfold.dev)
